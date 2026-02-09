@@ -1,0 +1,5 @@
+{
+  "name": "Smartwatch Scoreboard",
+  "description": "A simple and elegant scoreboard app designed for smartwatches, perfect for tracking scores in any game or match. Tap to score, reset with a button.",
+  "requestFramePermissions": []
+}
